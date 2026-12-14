@@ -1,0 +1,8 @@
+{
+  "plugins": {
+    "vim-tmux-navigator": {
+      "rev": "fb217852efb294a50a10507fc8d53709696b6e23",
+      "src": "https://github.com/christoomey/vim-tmux-navigator"
+    }
+  }
+}
